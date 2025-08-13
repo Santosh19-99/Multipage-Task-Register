@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex">
+    <aside class=" bg-white h-[100vh] shadow-md w-[18%]">
+        <h1 class="pl-3 pt-2 font-semibold text-2xl">Dashboard</h1>
+        <hr class="mt-4 mb-4 w-[100%">
+        <nav class="">
+            <ul>
+                <li class="pl-3 pt-2 pb-2  hover:bg-[#e5e7eb]"><a href="./category.html">Category</a></li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="./news.html">News</li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="/index.html"
+                        class="font-semibold text-red-500">Logout </a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="bg-[#f3f4f6] w-[100%] p-5">
+        <div class="bg-white p-5 m-5 rounded-md">
+            <h1 class="pb-3 text-2xl font-bold">Add New Category</h1>
+            <div class="flex  gap-1">
+                <input type="text" placeholder="Enter category name" class="w-[95%] p-2 border rounded outline-none">
+                <button class="bg-[#2563eb] p-2 px-5 text-white rounded hover:bg-[#023fc2] cursor-pointer w-[5%]">Add</button>
+            </div>
+            <table class="border-collapse border border-black w-full mt-4">
+                <thead class="bg-[#e5e7eb]">
+                    <tr>
+                        <th class="border border-black px-4 py-2 text-start">S.No</th>
+                        <th class="border border-black px-4 py-2 text-start">Category Name</th>
+                        <th class="border border-black px-4 py-2 text-start">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="border border-black px-4 py-2 text-start">1</td>
+                        <td class="border border-black px-4 py-2 text-start">Sports</td>
+                        <td class="border border-black px-4 py-2 text-start gap-2">
+                            <button class="bg-[#16a34a] text-white p-1 px-3 rounded">Edit</button>
+                            <button class="bg-[#dc2626] text-white p-1 px-3 rounded">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="border border-black px-4 py-2 text-start">2</td>
+                        <td class="border border-black px-4 py-2 text-start">Technology</td>
+                        <td class="border border-black px-4 py-2 text-start">
+                            <button class="bg-[#16a34a] text-white p-1 px-3 rounded">Edit</button>
+                            <button class="bg-[#dc2626] text-white p-1 px-3 rounded">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+</body>
+
+</html>

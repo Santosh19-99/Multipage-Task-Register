@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex">
+    <aside class=" bg-white h-[100vh] shadow-md w-[18%]">
+        <h1 class="pl-3 pt-2 font-semibold text-2xl">Dashboard</h1>
+        <hr class="mt-4 mb-4 w-[100%">
+        <nav class="">
+            <ul>
+                <li class="pl-3 pt-2 pb-2  hover:bg-[#e5e7eb]"><a href="./category.html">Category</a></li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="./news.html">News</li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="/index.html"
+                        class="font-semibold text-red-500">Logout </a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="bg-[#f3f4f6] w-[100%]">
+        <div class="p-5 bg-white w-[95%] mx-auto rounded-md m-4 flex flex-col gap-5">
+            <h1 class="text-2xl font-semibold">Add News</h1>
+            <div>
+                <p class="font-semibold">Title</p>
+                <input type="text" placeholder="News Title" class="w-[95%] p-2 border rounded outline-none">
+            </div>
+            <div>
+                <p class="font-semibold">Description</p>
+                <textarea name="" id="" class="w-[95%] p-2 border rounded outline-none"
+                    placeholder="News Description"></textarea>
+            </div>
+            <div>
+                <p class="font-semibold">Category</p>
+                <select name="" id="" class="w-[95%]">
+                    <option value="">Select Category</option>
+                    <option value="">Sports</option>
+                    <option value="">Technology</option>
+                    <option value="">Entertainment</option>
+                </select>
+            </div>
+            <div>
+                <p class="font-semibold">Upload Image</p>
+                <input type="file" class="w-[95%] p-2 border rounded">
+            </div>
+            <button class="bg-[#2563eb] p-2 px-5 text-white rounded hover:bg-[#023fc2] cursor-pointer w-fit">Add News</button>
+            <div class="bg-white rounded-md">
+                <h1 class="pb-3 text-2xl font-bold">News list</h1>
+                <table class="border-collapse border border-black w-[100%] mt-4">
+                    <thead class="bg-[#e5e7eb]">
+                        <tr>
+                            <th class="border border-black px-4 py-2 text-start">Title</th>
+                            <th class="border border-black px-4 py-2 text-start">Category</th>
+                            <th class="border border-black px-4 py-2 text-start">Image</th>
+                            <th class="border border-black px-4 py-2 text-start">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="border border-black px-4 py-2 text-start">1</td>
+                            <td class="border border-black px-4 py-2 text-start">Sports</td>
+                            <td class="border border-black px-4 py-2 text-start gap-2">
+                                <img class="w-[200px]"
+                                    src="https://www.thesun.co.uk/wp-content/uploads/2024/10/race-winner-max-verstappen-netherlands-911935644.jpg?w=1240"
+                                    alt="Image">
+                            </td>
+                            <td class="border border-black px-4 py-2 text-start">
+                                <button class="bg-[#16a34a] text-white p-1 px-3 rounded">Edit</button>
+                                <button class="bg-[#dc2626] text-white p-1 px-3 rounded">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

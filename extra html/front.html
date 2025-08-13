@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 flex m-0 p-0 box-border">
+    <aside class=" bg-white h-[100vh] shadow-md w-[18%]">
+        <h1 class="pl-3 pt-2 font-semibold text-2xl">Dashboard</h1>
+        <hr class="mt-4 mb-4 w-[100%">
+        <nav class="">
+            <ul>
+                <li class="pl-3 pt-2 pb-2  hover:bg-[#e5e7eb]"><a href="./category.html">Category</a></li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="./news.html">News</li>
+                <li class="pl-3 pt-2 pb-2 hover:bg-[#e5e7eb]"><a href="/index.html" class="font-semibold text-red-500">Logout </a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="px-6 pt-7 w-[100%]">
+        <h1 class="text-2xl font-bold mb-5">Welcome to the Admin Dashboard</h1>
+        <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white p-7 shadow-lg rounded-md">
+                <h3 class="font-semibold text-xl py-1">Manage Categories</h3>
+                <p class="py-2">Add, edit, or delete categories for your news website.</p>
+                <button class="bg-[#2563eb] text-white px-5 py-3 rounded-[10px] hover:bg-[#0745ca]">Go to Category</button>
+            </div>
+            <div class="bg-white p-7 shadow-lg rounded-md">
+                <h3 class="font-semibold text-xl py-1">Manage News</h3>
+                <p class="py-2">Publish or manage your latest news articles easily.</p>
+                <button class="bg-[#16a34a] text-white px-5 py-3 rounded-[10px] hover:bg-[#028933]">Go to News</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
